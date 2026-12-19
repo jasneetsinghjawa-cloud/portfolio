@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jasneet Singh Jawa</title>
+<meta name="claude:search" content="Personal portfolio website of a computer science and AI student. A dark deep-space page with orbiting planets (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune), passing asteroids, and twinkling stars, plus sections for about, skills, projects, hobbies and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.pre{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+<canvas id="spaceBack" class="space" aria-hidden="true"></canvas>
+<canvas id="spaceFront" class="space" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true"><defs><filter id="liquidCard" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence id="liqTurb" type="fractalNoise" baseFrequency="0.016 0.024" numOctaves="2" seed="7" result="noise"/><feDisplacementMap id="liqDisp" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+
+<div class="page">
+
+<nav class="nav" aria-label="Main">
+<a class="brand" href="#top" data-go>Jasneet</a>
+<div class="links">
+<a href="#about" data-go>About</a><a href="#skills" data-go>Skills</a><a href="#projects" data-go>Projects</a><a href="#beyond" data-go>Beyond code</a><a href="#contact" data-go>Contact</a>
+</div>
+<button id="spaceBtn" class="tog" type="button" aria-pressed="true">Space: on</button>
+</nav>
+
+<header class="hero" id="top">
+<div class="copy">
+<div class="eyebrow">Computer Science and AI · Delhi</div>
+<h1 class="name"><span class="w" style="animation-delay:2.3s">Jasneet</span><span class="w" style="animation-delay:2.38s">Singh Jawa</span></h1>
+<p class="lead">B.Tech student in Computer Science & AI at <b>Newton School of Technology</b> — exploring how code, curiosity, and clean design come together.</p>
+<div class="cta"><a class="btn pri" href="#skills" data-go>See what I work with</a><a class="btn gho" href="#contact" data-go>Get in touch</a></div>
+</div>
+<div class="cue"><i></i>Scroll</div>
+</header>
+
+<section class="sec" id="about">
+<div class="k pre" data-r>About</div>
+<h2 class="pre" data-r>Studying how to build with code.</h2>
+<div class="ab">
+<div class="pre" data-r>
+<p>I'm <b>Jasneet Singh Jawa</b>, a Computer Science and AI student at <b>Newton School of Technology</b> in Delhi, drawn to building things that feel thoughtful and intuitive.</p>
+<p>I enjoy turning ideas into working software, learning how systems fit together, and keeping a steady balance between late-night problem solving and life offline.</p>
+</div>
+<div class="card edu pre" data-r>
+<small>Education</small>
+<h3>B.Tech, Computer Science and AI</h3>
+<p>Newton School of Technology, Delhi</p>
+<span class="pill">Currently pursuing</span>
+</div>
+</div>
+</section>
+
+<section class="sec" id="skills">
+<div class="k pre" data-r>Skills</div>
+<h2 class="pre" data-r>The tools I use.</h2>
+<div class="sk">
+<div class="card pre" data-r><span class="tag">Py · Language</span><h3>Python</h3><p>Writing clean scripts, data structures, and algorithmic solutions using <code>def</code>, list comprehensions, and modular packages for automation and AI coursework.</p></div>
+<div class="card pre" data-r><span class="tag">$_ · Shell</span><h3>Bash</h3><p>Navigating Linux environments, chaining commands with pipes (<code>grep | awk | sed</code>), and writing shell scripts to automate repetitive terminal workflows.</p></div>
+<div class="card pre" data-r><span class="tag">git · VCS</span><h3>Git</h3><p>Tracking code history cleanly with branching, rebasing, and atomic commits via <code>git add</code>, <code>git commit -m</code>, and <code>git diff</code> across projects.</p></div>
+<div class="card pre" data-r><span class="tag">GH · Platform</span><h3>GitHub</h3><p>Managing remote repositories, pull requests, and open-source workflows using <code>git push origin main</code> to ship and collaborate on code.</p></div>
+<div class="card pre" data-r><span class="tag">&lt;/&gt; · Markup</span><h3>HTML</h3><p>Building accessible, semantic web layouts with <code>&lt;section&gt;</code>, <code>&lt;canvas&gt;</code>, and clean document structure paired with modern CSS and JavaScript.</p></div>
+</div>
+</section>
+
+<section class="sec" id="projects">
+<div class="k pre" data-r>Projects</div>
+<div class="pj">
+<a class="card pre" data-r href="https://github.com/jasneetsinghjawa-cloud/vedic-urja" target="_blank" rel="noopener noreferrer"><span class="tag">Web · GitHub ↗</span><h3>Vedic Urja</h3><p>A responsive website for Vedic Urja Alternative Therapy Center, designed to showcase its services, introduce the therapist, provide clinic information, and help visitors connect with the center.</p></a>
+</div>
+</section>
+
+<section class="sec" id="beyond">
+<div class="k pre" data-r>Beyond code</div>
+<h2 class="pre" data-r>What I do offline.</h2>
+<div class="bd">
+<div class="card pre" data-r>
+<div class="art"><svg class="gtr" width="180" height="104" viewBox="0 0 180 104" aria-hidden="true">
+<g transform="rotate(-14 90 54)">
+<path d="M26 52C26 30 46 20 62 28C70 32 76 37 84 37C92 37 98 30 108 30C120 30 128 40 128 52C128 64 120 74 108 74C98 74 92 67 84 67C76 67 70 72 62 76C46 84 26 74 26 52Z" fill="rgba(244,246,250,.06)" stroke="var(--snow)" stroke-width="2"/>
+<circle cx="88" cy="52" r="11" fill="#06070b" stroke="var(--ember)" stroke-width="1.8"/>
+<rect x="46" y="42" width="6" height="20" rx="2" fill="var(--snow)"/>
+<rect x="116" y="47" width="44" height="10" rx="2" fill="#0b0d14" stroke="var(--snow)" stroke-width="1.5"/>
+<path d="M160 44L174 42L176 52L174 62L160 60Z" fill="rgba(224,173,99,.18)" stroke="var(--snow)" stroke-width="1.5" stroke-linejoin="round"/>
+<g class="gtr-str">
+<line x1="52" y1="48" x2="164" y2="48" stroke-width=".9"/>
+<line x1="52" y1="50.7" x2="164" y2="50.7" stroke-width="1"/>
+<line x1="52" y1="53.3" x2="164" y2="53.3" stroke-width="1.1"/>
+<line x1="52" y1="56" x2="164" y2="56" stroke-width="1.2"/>
+</g>
+</g>
+</svg></div>
+<h3>Guitar</h3><p>Playing is how I switch off after a long day of code.</p></div>
+<div class="card pre" data-r>
+<div class="art"><svg width="120" height="110" viewBox="0 0 120 110" aria-hidden="true"><ellipse class="sh" cx="60" cy="98" rx="30" ry="6" fill="#000"/><g class="ball"><circle cx="60" cy="42" r="26" fill="#f4f6fa"/><path d="M34 42Q60 30 86 42M34 42Q60 54 86 42M60 16V68" fill="none" stroke="#06070b" stroke-width="2.5"/></g></svg></div>
+<h3>Sports</h3><p>Always up for a game, and always following the scores.</p></div>
+<div class="card pre" data-r>
+<div class="art"><div class="eq" aria-hidden="true"><i style="animation-delay:-.2s"></i><i style="animation-delay:-.7s"></i><i style="animation-delay:-.4s"></i><i style="animation-delay:-.9s"></i><i style="animation-delay:-.1s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.8s"></i></div></div>
+<h3>Music</h3><p>Headphones on for studying, coding and everything in between.</p></div>
+</div>
+</section>
+
+<section class="sec" id="contact">
+<div class="k pre" data-r>Contact</div>
+<h2 class="pre" data-r>Let's talk.</h2>
+<p class="pre" data-r style="margin-top:18px;font-size:20px;color:var(--mist);max-width:52ch">Reach out or check out my work through any of the cards below.</p>
+<div class="ct">
+<a class="card row pre" data-r href="mailto:jasneetsinghjawa@gmail.com"><span>Email</span><span>Send a message ↗</span></a>
+<a class="card row pre" data-r href="https://github.com/jasneetsinghjawa-cloud" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>View profile ↗</span></a>
+<a class="card row pre" data-r href="https://www.linkedin.com/in/jasneet-singh-jawa-b174a8399/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>Connect ↗</span></a>
+</div>
+</section>
+<footer class="foot"><span>© 2026 Jasneet Singh Jawa</span><span>B.Tech CSE and AI · Newton School of Technology, Delhi</span></footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
