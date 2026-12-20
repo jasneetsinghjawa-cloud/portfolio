@@ -321,10 +321,12 @@ function draw(dt){
     xB.beginPath();xB.moveTo(mt.x,mt.y);xB.lineTo(mt.x-dx,mt.y-dy);xB.stroke();
   }
 
-  /* 2. Solar System Geometry with 3D Cursor Tilt & Pitch */
-  var sunX=W*0.7+cx*48;
+  /* 2. Solar System Geometry (capped reference CSS size so browser Cmd-/+ zoom scales background proportionally with content) */
+  var refW=Math.min(W,1500);
+  var refMax=Math.min(Math.max(W,H),1500);
+  var sunX=W*0.5+refW*0.2+cx*48;
   var sunY=H*0.42+cy*36;
-  var baseDim=Math.max(W,H)*0.68;
+  var baseDim=refMax*0.68;
   var tilt=-0.24+cx*0.22;
   var flat=0.46+cy*0.26;
 
